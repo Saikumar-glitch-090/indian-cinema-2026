@@ -19,6 +19,7 @@ button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid #fff;ou
 .top0{display:flex;justify-content:space-between;align-items:flex-start;gap:20px 40px;flex-wrap:wrap}.top0>div:first-child{flex:1 1 420px}
 #timer{background:var(--up);border:2px solid #6d3f9c;border-radius:18px;padding:12px 18px;margin-bottom:20px}#timer p{font-size:15px;color:var(--soft)}
 #clock{display:flex;gap:16px;font-variant-numeric:tabular-nums}#clock b{display:block;font-size:38px;line-height:1.1;font-weight:800;color:var(--hi);min-width:1.3em}#clock span{font-size:14px}
+.star{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;border-radius:22px;background:var(--hi);color:#1b0b2e;font-weight:700;text-decoration:none}.star:hover{background:#fff}
 .hero h1{font-size:clamp(38px,6vw,52px);max-width:13em}.hero .in{margin:10px 0 22px;max-width:58ch;color:var(--soft)}
 #langs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;position:relative;z-index:1}
 #langs button{border:0;text-align:left;cursor:pointer;background:var(--c);color:#1b0b2e;border-radius:18px;padding:14px 16px 12px;display:grid;gap:0;transition:transform .2s,opacity .2s}
@@ -30,7 +31,8 @@ button,input{font:inherit;color:inherit}:focus-visible{outline:3px solid #fff;ou
 <header class="hero"><div class="w">
 <div class="top0"><div><h1>India's 2026 at the movies, in five languages</h1>
 <p class="in">Ramayana took the most money. A handful of tiny films took the year. Choose a language to follow it from January to December.</p></div>
-<div id="timer" role="timer"><p id="tl">2026 ends in (India time)</p><div id="clock"></div></div></div>
+<div id="timer" role="timer"><p id="tl">2026 ends in (India time)</p><div id="clock"></div>
+<a class="star" href="https://github.com/Saikumar-glitch-090/indian-cinema-2026">★ Star on GitHub</a></div></div>
 <div id="langs"></div></div>
 <style>
 .hall{position:relative;margin-top:26px;padding-bottom:64px}
@@ -87,6 +89,7 @@ footer{background:#0e0419;padding:36px 0;font-size:15px;color:var(--soft)}footer
 <footer><div class="w"><p>This is a selection of notable releases, not every film. Collections are trade estimates in crore rupees, read on 30 December 2026, and sources differ. Films still in cinemas will keep adding to their totals. A film released in several languages appears once, under its home industry.</p>
 <p>Gross: Koimoi for <a href="https://www.koimoi.com/box-office/hits-flops/tollywood-telugu-box-office-collection-verdicts/">Telugu</a>; Sacnilk for <a href="https://www.sacnilk.com/latest-boxoffice-collection/hindi-movies-2026">Hindi</a>, <a href="https://www.sacnilk.com/latest-boxoffice-collection/tamil-movies-2026">Tamil</a>, <a href="https://www.sacnilk.com/latest-boxoffice-collection/malayalam-movies-2026">Malayalam</a> and <a href="https://www.sacnilk.com/latest-boxoffice-collection/kannada-movies-2026">Kannada</a>; Filmibeat for Maatrubhumi; Wikipedia for two small Kannada films.</p>
 <p>Results: the same trackers, and where they give none, year-end reports from <a href="https://www.outlookindia.com/art-entertainment/year-ender-2026-jailer-2-to-bethlehem-kudumba-unit-the-highest-grossing-south-indian-movies">Outlook</a>, <a href="https://freepressjournal.in/entertainment/year-ender-2026-dhurandhar-2-dominates-eetha-shines-ramayana-part-1-falls-short-of-expectations-bollywoods-box-office-hits-and-misses-the-year">Free Press Journal</a>, <a href="https://iol.co.za/thepost/bollywood/2026-12-28-rajinikanth-suriya-and-vijay-lead-kollywoods-biggest-hits-and-misses-of-2026/">The Post</a>, Siasat, Filmibeat and SkooPlay. "Plus" means the film recovered its cost. Budgets: Outlook, Free Press Journal and Siasat. Dates and cast: mostly Wikipedia.</p>
+<p>Enjoyed this? <a href="https://github.com/Saikumar-glitch-090/indian-cinema-2026">Give it a star on GitHub</a>.</p>
 <p><b>Copyrights © 2026 SAIKUMAR YD. All Rights Reserved.</b> Film titles and names belong to their respective owners.</p></div></footer>
 <script>{
 const $=i=>document.getElementById(i),M='January February March April May June July August September October November December'.split(' ');
